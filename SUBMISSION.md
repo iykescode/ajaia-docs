@@ -1,7 +1,7 @@
 # Ajaia Docs — Submission
 
 - **Live app:** [https://ajaia-docs-cyan-delta.vercel.app/]
-- **Walkthrough:** [Paste the unlisted recording URL]
+- **Walkthrough:** [https://www.loom.com/share/dfcb72fb10c54009a706ab31b01d669c]
 - **Google Drive folder:** [https://drive.google.com/drive/folders/1lwsmHRJEAUjGXrfYpjqQH580nnjbbpbO?usp=sharing]
 
 ## Files included
